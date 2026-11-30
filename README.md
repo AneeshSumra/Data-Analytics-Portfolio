@@ -7,7 +7,7 @@ Retail profitability analysis across 10,000 orders using pandas and matplotlib.
 - Files: analysis.py, charts (PNG)
 
 ### Customer Analytics (Excel)
-Customer charge analysis across 1,068 records for MSc Business Analytics (Distinction).
+Customer charge analysis across 1,068 records for MSc Business Analytics.
 - Descriptive statistics, frequency distributions, pivot table breakdowns
 - Analysed charges by gender, income type, family status and property ownership
 - File: Customer_Analytics_Excel_Analysis.xlsx
